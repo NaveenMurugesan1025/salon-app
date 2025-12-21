@@ -1,0 +1,103 @@
+.App {
+  text-align: center;
+  background-color: #fff0f5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+.App-header {
+  background-color: #ff69b4;
+  padding: 20px;
+  color: white;
+  width: 100%;
+}
+.App-footer {
+  background-color: #ff69b4;
+  padding: 10px;
+  color: white;
+  width: 100%;
+  position: fixed;
+  bottom: 0;
+}
+.App-link {
+  color: #61dafb;
+} 
+.navbarheader {
+  background-color: #ff1493;
+  padding: 10px;
+  color: white;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.home{
+  margin-top: 20px;
+  font-size: 1.2em;
+  color: #555;
+  background-attachment: fixed;
+  background-size: cover;
+}
+@media screen {
+  .navbarheader {
+    flex-direction: column;
+    text-align: center;
+  }
+  .App-footer {
+    position: static;
+  }
+}
+.button {
+  background-color: #ff69b4;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+@media (max-width: 600px) {
+  .App-header, .App-footer, .navbarheader {
+    flex-direction: column;
+    text-align: center;
+  }
+  .button {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+.responsive-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+.card {
+  background-color: #ffe4e1;
+  border: 1px solid #ffb6c1;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.card-title {
+  font-size: 1.5em;
+  margin-bottom: 10px;
+  color: #ff1493;
+}
+.card-content {
+  font-size: 1em;
+  color: #666;
+}
+ @media images {
+  .responsive-image {
+    border: 5px solid #ff69b4;
+  }
+}
